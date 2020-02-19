@@ -338,4 +338,5 @@ enable on boot on computes
 ```
 
 
+Users can now submit jobs to the "normal" queue using standard submission scripts and the `sbatch` commmand.
 
