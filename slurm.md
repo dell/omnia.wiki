@@ -20,7 +20,7 @@ Repeat this step on all compute nodes
 clush -ab "/usr/sbin/create-munge-key"
 ```
 
-Now copy the master key to all compute nodes
+Now copy the key to all compute nodes
 
 ```
 clush -acp /etc/munge/munge.key
