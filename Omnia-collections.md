@@ -17,10 +17,27 @@ The `omnia` namespace should contain collections which are grouped by function:
 * management - a collection of roles for deploying management tools and dashboards
 
 ## `omnia.provision`
+### Roles
+* cobbler (__default__)
+* warewulf (_not implemented_)
+* maas (_not implemented_)
+* openstack (_not implemented_)
 
 ## `omnia.accelerator`
+### Roles
+* detect - a role for installing custom fact gathering script and refreshing `gather_fact`
+* nvidia - a role for installing Nvidia GPU drivers and deploying software/services
+* amd - a role for installing AMD GPU drivers and deploying software/services
+* xilinx - a role for installing Xilinx FPGA drivers and deploying software/services
+* alterra - a role for installing Intel FPGA drivers and deploying software/services
+* intel - a role for installing Intel Xe GPU drivers and deploying software/services
 
 ## `omnia.wlm`
+### Roles
+* slurm_manager
+* slurm_worker
+* k8s_manager
+* k8s_worker
 
 ## `omnia.storage`
 
