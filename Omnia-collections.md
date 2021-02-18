@@ -35,10 +35,13 @@ The `omnia` namespace should contain collections which are grouped by function:
 
 ## `omnia.wlm`
 ### Roles
+* slurm - meta-role for deploying Slurm clusters which leverages `slurm_manager` and `slurm_worker`
+* kubernetes - meta-role for deploying Kubernetes clusters which leverages `k8s_manager` and `k8s_worker`
 * slurm_manager
 * slurm_worker
 * k8s_manager
 * k8s_worker
+
 
 ## `omnia.storage`
 ### Roles
