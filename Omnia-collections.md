@@ -65,7 +65,6 @@ The `omnia` namespace should contain collections which are grouped by function:
 ### Roles
 * prometheus
 * ganglia
-* k8s_dashboard
 
 ## `omnia.logging`
 ### Roles
@@ -76,8 +75,10 @@ The `omnia` namespace should contain collections which are grouped by function:
 ### Roles
 * kubeflow
 * jupyterhub
-* awx
+* open_ondemand
 
 ## `omnia.management`
 ### Roles
 * lens
+* k8s_dashboard
+* awx
