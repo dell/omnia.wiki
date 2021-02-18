@@ -13,6 +13,7 @@ The `omnia` namespace should contain collections which are grouped by function:
 * storage - a collection of roles for deploying storage appliances and solutions
 * network - a collection of roles for deploying networking infrastructure and software-defined networks
 * monitoring - a collection of roles for deploying various monitoring tools
+* logging - a collection of roles for deploying various logging tools
 * platform - a collection of roles for deploying various user-facing platforms
 * management - a collection of roles for deploying management tools and dashboards
 
@@ -40,11 +41,40 @@ The `omnia` namespace should contain collections which are grouped by function:
 * k8s_worker
 
 ## `omnia.storage`
+### Roles
+* me4 - configuring Dell EMC PowerVault ME4 arrays
+* me5 - configuring Dell EMC PowerVault ME5 arrays
+* onefs - configuring Dell EMC Isilon/PowerScale appliances and deploying CSI operators
+* beegfs - deploy a BeeGFS filesystem
+* lustre - deploy a Lustre filesystem
+* nfs - deploy a NFS filesystem
 
 ## `omnia.network`
+### Roles
+* os10 - configure Dell EMC PowerSwitch Ethernet switch running OS10
+* sonic - configure ethernet switch running SoNIC
+* infiniband - deploy an Infiniband fabric
+* roce - deploy a RoCE fabric
+* calico - deploy calico SDN
+* flannel - deploy flannel SDN
 
 ## `omnia.monitoring`
+### Roles
+* prometheus
+* ganglia
+* k8s_dashboard
+
+## `omnia.logging`
+### Roles
+* fluentd
+* elk
 
 ## `omnia.platform`
+### Roles
+* kubeflow
+* jupyterhub
+* awx
 
 ## `omnia.management`
+### Roles
+* lens
