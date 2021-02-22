@@ -34,9 +34,10 @@ The `omnia` namespace should contain collections which are grouped by function:
 * intel - a role for installing Intel Xe GPU drivers and deploying software/services
 
 ## `omnia.wlm`
+### Playbooks
+* slurm - deploy Slurm clusters by leveraging `slurm_manager` and `slurm_worker` roles
+* kubernetes - deploy Kubernetes clusters by leveraging `k8s_manager` and `k8s_worker` roles
 ### Roles
-* slurm - meta-role for deploying Slurm clusters which leverages `slurm_manager` and `slurm_worker`
-* kubernetes - meta-role for deploying Kubernetes clusters which leverages `k8s_manager` and `k8s_worker`
 * slurm_manager
 * slurm_worker
 * k8s_manager
@@ -44,12 +45,17 @@ The `omnia` namespace should contain collections which are grouped by function:
 
 
 ## `omnia.storage`
+### Playbooks
+* beegfs - deploy a BeeGFS filesystem leveraging `beegfs_mds` and `beegfs_ost` roles
+* lustre - deploy a Lustre filesystem leveraging `lustre_mds` and `lustre_ost` roles
 ### Roles
 * me4 - configuring Dell EMC PowerVault ME4 arrays
 * me5 - configuring Dell EMC PowerVault ME5 arrays
 * onefs - configuring Dell EMC Isilon/PowerScale appliances and deploying CSI operators
-* beegfs - deploy a BeeGFS filesystem
-* lustre - deploy a Lustre filesystem
+* beegfs_mds
+* beegfs_ost
+* lustre_mds
+* lustre_ost
 * nfs - deploy a NFS filesystem
 
 ## `omnia.network`
