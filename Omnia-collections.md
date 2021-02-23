@@ -17,12 +17,24 @@ The `omnia` namespace should contain collections which are grouped by function:
 * platform - a collection of roles for deploying various user-facing platforms
 * management - a collection of roles for deploying management tools and dashboards
 
+## `omnia.cluster`
+### Playbooks
+* create
+* destroy
+* grow
+*shrink
+
+## `omnia.appliance`
+### Playbooks
+* create
+
 ## `omnia.provision`
 ### Roles
 * cobbler (__default__)
 * warewulf (_not implemented_)
 * maas (_not implemented_)
 * openstack (_not implemented_)
+* idrac
 
 ## `omnia.accelerator`
 ### Roles
