@@ -24,7 +24,7 @@ The `omnia` namespace should contain collections which are grouped by function:
 * create
 * destroy
 * grow
-*shrink
+* shrink
 
 ## `omnia.appliance`
 ### Playbooks
@@ -39,6 +39,8 @@ The `omnia` namespace should contain collections which are grouped by function:
 * idrac
 
 ## `omnia.accelerator`
+### Playbooks
+* deploy - deploy supported accelerators
 ### Roles
 * detect - a role for installing custom fact gathering script and refreshing `gather_fact`
 * nvidia - a role for installing Nvidia GPU drivers and deploying software/services
